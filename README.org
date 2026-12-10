@@ -4,6 +4,6 @@ A ZeroMQ implementation in Common Lisp for SBCL that does not use libzmq
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/lispnik/zmtp.git                   |
-| commit  | 0000000                                                    |
+| commit  | b7e3f66                                                    |
 | systems | zmtp zmtp/interop                                         |
 |---------+------------------------------------------------------------|
